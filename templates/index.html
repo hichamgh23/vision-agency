@@ -1,0 +1,98 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<header class="relative pt-32 pb-24 lg:pt-48 lg:pb-32 px-6 overflow-hidden bg-white">
+    <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-[#93C572]/15 blur-[120px] rounded-full pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto relative z-10">
+        <div class="max-w-3xl">
+            <div class="inline-block border border-[#93C572]/30 bg-[#93C572]/10 px-4 py-1.5 rounded-full text-[#93C572] text-[10px] font-black uppercase tracking-widest mb-6">
+                Agence d'Ingénierie Logicielle
+            </div>
+            <h1 class="text-5xl md:text-7xl font-black text-slate-900 uppercase tracking-tighter leading-[1]">
+                Digitalisez votre <br><span class="text-[#93C572]">Commerce.</span>
+            </h1>
+            <p class="mt-6 text-slate-600 text-lg max-w-xl font-light leading-relaxed">
+                Des sites web ultra-rapides, des applications sur-mesure et des systèmes de gestion automatisés pour écraser votre concurrence. On construit votre infrastructure digitale.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row gap-4">
+                <a href="#contact" class="bg-[#93C572] text-white text-center px-8 py-4 text-xs font-black uppercase tracking-widest hover:bg-slate-900 transition-colors duration-300">
+                    Parlons de votre projet
+                </a>
+                <a href="#metiers" class="border border-slate-200 text-slate-900 text-center px-8 py-4 text-xs font-black uppercase tracking-widest hover:bg-slate-50 transition-colors duration-300">
+                    Découvrir nos solutions
+                </a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<section id="metiers" class="py-24 px-6 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto">
+        <div class="mb-16">
+            <h2 class="text-3xl font-black text-slate-900 uppercase tracking-tighter">Des packs pensés pour <span class="text-[#93C572]">votre secteur</span></h2>
+            <p class="text-slate-500 mt-2 text-sm">Choisissez votre domaine, nous avons l'infrastructure prête à être déployée.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <a href="/metiers/restaurant" class="group block p-8 bg-white border border-slate-200 hover:border-[#93C572] transition-all duration-300">
+                <i class="fa-solid fa-utensils text-2xl text-[#93C572] mb-6 group-hover:scale-110 transition-transform"></i>
+                <h3 class="text-xl font-bold text-slate-900 mb-2 uppercase tracking-tight">Restaurants & Fast-Food</h3>
+                <p class="text-xs text-slate-500 mb-6">Menus digitaux interactifs, systèmes de Click & Collect et gestion des commandes en temps réel.</p>
+                <span class="text-[10px] font-black text-[#93C572] uppercase tracking-widest group-hover:text-slate-900 transition-colors">Voir le pack ➔</span>
+            </a>
+
+            <a href="/metiers/coiffeur" class="group block p-8 bg-white border border-slate-200 hover:border-[#93C572] transition-all duration-300">
+                <i class="fa-solid fa-scissors text-2xl text-[#93C572] mb-6 group-hover:scale-110 transition-transform"></i>
+                <h3 class="text-xl font-bold text-slate-900 mb-2 uppercase tracking-tight">Salons & Beauté</h3>
+                <p class="text-xs text-slate-500 mb-6">Systèmes de réservation en ligne synchronisés, gestion d'agenda et vitrine digitale premium.</p>
+                <span class="text-[10px] font-black text-[#93C572] uppercase tracking-widest group-hover:text-slate-900 transition-colors">Voir le pack ➔</span>
+            </a>
+
+            <a href="/metiers/cabinet" class="group block p-8 bg-white border border-slate-200 hover:border-[#93C572] transition-all duration-300">
+                <i class="fa-solid fa-stethoscope text-2xl text-[#93C572] mb-6 group-hover:scale-110 transition-transform"></i>
+                <h3 class="text-xl font-bold text-slate-900 mb-2 uppercase tracking-tight">Cabinets & Santé</h3>
+                <p class="text-xs text-slate-500 mb-6">Plateformes sécurisées, informations pratiques claires et professionnalisme numérique absolu.</p>
+                <span class="text-[10px] font-black text-[#93C572] uppercase tracking-widest group-hover:text-slate-900 transition-colors">Voir le pack ➔</span>
+            </a>
+
+            <a href="/metiers/independant" class="group block p-8 bg-white border border-slate-200 hover:border-[#93C572] transition-all duration-300">
+                <i class="fa-solid fa-briefcase text-2xl text-[#93C572] mb-6 group-hover:scale-110 transition-transform"></i>
+                <h3 class="text-xl font-bold text-slate-900 mb-2 uppercase tracking-tight">Indépendants & PME</h3>
+                <p class="text-xs text-slate-500 mb-6">Sites vitrines robustes, optimisation de la conversion et génération de leads qualifiés.</p>
+                <span class="text-[10px] font-black text-[#93C572] uppercase tracking-widest group-hover:text-slate-900 transition-colors">Voir le pack ➔</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<section id="services" class="py-24 px-6 bg-white">
+    <div class="max-w-7xl mx-auto flex flex-col md:flex-row gap-16 items-center">
+        <div class="md:w-1/2">
+            <h2 class="text-4xl md:text-5xl font-black text-slate-900 uppercase tracking-tighter mb-6">Notre <span class="text-[#93C572]">Expertise.</span></h2>
+            <p class="text-slate-600 mb-8 leading-relaxed">Nous construisons des machines à vendre en combinant des architectures logicielles puissantes et des interfaces pensées pour l'utilisateur.</p>
+            
+            <ul class="space-y-6">
+                <li class="flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-[#93C572] shrink-0"><i class="fa-solid fa-server"></i></div>
+                    <div>
+                        <h4 class="text-slate-900 font-bold uppercase tracking-tight">Ingénierie & Performance</h4>
+                        <p class="text-sm text-slate-500">Développement sous Django. Des bases de données solides, sécurisées et des temps de chargement instantanés.</p>
+                    </div>
+                </li>
+                <li class="flex items-start gap-4">
+                    <div class="w-10 h-10 rounded-full bg-slate-100 flex items-center justify-center text-[#93C572] shrink-0"><i class="fa-solid fa-mobile-screen"></i></div>
+                    <div>
+                        <h4 class="text-slate-900 font-bold uppercase tracking-tight">UI/UX & Mobile First</h4>
+                        <p class="text-sm text-slate-500">Écosystèmes React Native et designs réactifs. Nous optimisons le parcours client pour maximiser vos ventes.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+        <div class="md:w-1/2 bg-slate-50 border border-slate-200 aspect-square flex items-center justify-center relative overflow-hidden group">
+            <div class="absolute inset-0 bg-gradient-to-tr from-[#93C572]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+            <i class="fa-solid fa-code-branch text-7xl text-[#93C572]/50 group-hover:scale-110 transition-transform duration-500"></i>
+        </div>
+    </div>
+</section>
+{% endblock %}
